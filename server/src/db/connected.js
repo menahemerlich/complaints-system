@@ -3,7 +3,6 @@ import 'dotenv/config'
 
 let db
 export async function connect() {
-    console.log("URI:", process.env.URI);
     if (db) return db
     const uri = process.env.URI    
     const client = new MongoClient(uri);
@@ -12,4 +11,3 @@ export async function connect() {
     console.log("connected to MongoDB!", db.databaseName);
     return db
 }
-connect()
