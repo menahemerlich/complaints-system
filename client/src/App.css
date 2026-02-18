@@ -1,0 +1,137 @@
+#complaint {
+    background-color: azure;
+    text-align: center;
+    border-radius: 15px;
+    width: 350px;
+    min-height: 200px;
+    padding: 1em;
+    margin: 1em;
+    box-shadow: 5px 5px 5px gray;
+    display: grid;
+    grid-template-rows: 1fr 3fr 1fr;
+    word-wrap: break-word;
+}
+
+.complaints {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+header {
+    border-bottom: 1px solid gray;
+    height: 3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.SubmissionPortal {
+    background-color: white;
+    width: 60%;
+    height: 10em;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px gray;
+
+}
+
+.SubmissionPortal h1 {
+    border-bottom: 1px solid rgb(199, 193, 193);
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 1em 3em;
+    border-radius: 5px;
+    border: none;
+    opacity: 0.7;
+}
+button:hover{
+    opacity: 1;
+    border: 5px solid gray;
+}
+.CommandCenter{
+    background-color: white;
+    width: 60%;
+    height: 10em;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px gray;
+}
+.CommandCenter h1 {
+    border-bottom: 1px solid rgb(199, 193, 193);
+}
+.CommandCenter button{
+    background-color: blue;
+}
+.submitComplaint{
+    background-color: white;
+    width: 60%;
+    height: 30em;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px gray;
+}
+.submitComplaint h2 {
+    border-bottom: 1px solid rgb(199, 193, 193);
+}
+.copmlaint{
+    text-align: end;
+    font-size: 20px;
+    margin-right: 2em;
+}
+select{
+    width: 200px;
+}
+textarea{
+    width: 80%;
+    padding: 2em;
+}
+.submitComplaint button{
+    margin-top: 2em;
+}
+.AdmonLogin{
+    background-color: white;
+    width: 60%;
+    height: 15em;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px gray;
+}
+.AdmonLogin h2 {
+    border-bottom: 1px solid rgb(199, 193, 193);
+}
+.AdmonLogin input{
+    width: 20%;
+    padding: 1em;
+}
+.AdmonLogin button{
+    background-color: blue;
+    margin-top: 2em;
+
+}
+.filter-btn{
+    background-color: azure;
+    color: black;
+    border-radius: 0;
+    border: 1px, solid;
+}
+
+.filter-btn:hover {
+    background: green;
+    border: none;
+    color: white;
+}
+
+.filter-btn.active {
+    background: #007bff;
+    color: white;
+    border: 3px solid gray;
+}

@@ -5,9 +5,8 @@ function CommandCenter() {
     const navigate = useNavigate()
 
   return (
-    <div>
+    <div className='CommandCenter'>
         <h1>⛔ !למפקדים בלבד</h1>
-        <input type="password" placeholder='password'/>
         <button onClick={()=>{
             navigate("/admin/login")
         }}

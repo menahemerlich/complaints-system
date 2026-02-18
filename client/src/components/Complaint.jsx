@@ -33,18 +33,26 @@ function Complaint() {
         };
     }
     return (
-        <div>
-            <select name="" id="" onChange={(e) => setCategory(e.target.value)}>
-                <option value=""> </option>
-                <option value="food">אוכל</option>
-                <option value="equipment">ציוד</option>
-                <option value="orders">פקודות</option>
-                <option value="other">אחר</option>
-            </select>
-            <textarea name="" id="" placeholder='תוכן התלונה' onChange={(e) => setMessage(e.target.value)}></textarea>
+        <>
+            <div className='copmlaint'>
+                <div className='category'>
+                    <p>:תחום התלונה</p>
+                    <select name="" id="" onChange={(e) => setCategory(e.target.value)}>
+                        <option value=""> </option>
+                        <option value="אוכל">אוכל</option>
+                        <option value="ציוד">ציוד</option>
+                        <option value="פקודות">פקודות</option>
+                        <option value="אחר">אחר</option>
+                    </select>
+                </div>
+                <div className='message'>
+                    <p>:תוכן התלונה</p>
+                    <textarea rows={7} placeholder='...כתוב את התלונה שלך' onChange={(e) => setMessage(e.target.value)}></textarea>
+                </div>
+            </div>
             <button onClick={() => { send() }}
             >שליחה</button>
-        </div>
+        </>
     )
 }
 

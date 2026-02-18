@@ -5,7 +5,7 @@ function SubmissionPortal() {
     const navigate = useNavigate()
 
   return (
-    <div>
+    <div className='SubmissionPortal'>
         <h1>המערכת מיועדת לשליחת תלונות אנונימיות</h1>
         <button onClick={()=>{
             navigate("/submit")

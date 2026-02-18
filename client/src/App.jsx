@@ -3,19 +3,27 @@ import './App.css'
 import HomePage from './pages/HomePage';
 import SubmitComplaintPage from './pages/SubmitComplaintPage';
 import AdminLoginPage from './pages/AdminLoginPage';
+import AdminComplaintsPage from './pages/AdminComplaintsPage';
+import { ProviderContext } from './components/ProviderContext';
+import Protected from './components/Protected';
 
 function App() {
 
   return (
-
-    <BrowserRouter>
-    <Routes>
-      <Route path='/' element={<HomePage/>}/>
-      <Route path='/submit' element={<SubmitComplaintPage/>}/>
-      <Route path='/admin/login' element={<AdminLoginPage/>}/>
-    </Routes>
-    </BrowserRouter>
-
+    <ProviderContext>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<HomePage />} />
+          <Route path='/submit' element={<SubmitComplaintPage />} />
+          <Route path='/admin/login' element={<AdminLoginPage />} />
+          <Route path='/admin' element={
+            <Protected>
+              <AdminComplaintsPage />
+            </Protected>
+          } />
+        </Routes>
+      </BrowserRouter>
+    </ProviderContext>
   )
 }
 
